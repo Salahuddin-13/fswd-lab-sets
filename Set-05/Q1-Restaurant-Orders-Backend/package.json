@@ -1,0 +1,9 @@
+{
+  "name": "set05-q1-restaurant-orders-backend",
+  "version": "1.0.0",
+  "description": "Restaurant Online Orders backend using http, url, callbacks, and EventEmitter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

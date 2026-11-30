@@ -1,0 +1,13 @@
+{
+  "name": "set06-q2-student-management-backend",
+  "version": "1.0.0",
+  "description": "Student Management Backend with Express, MongoDB/Mongoose, Redirects, Callbacks, Events, and FS Blocking vs Non-Blocking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.7.0"
+  }
+}

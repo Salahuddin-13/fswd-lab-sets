@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Set 13 - Q1: Largest Number in Array</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; background: #f1f5f9; padding: 40px 16px; }
+    .box { max-width: 480px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 8px 20px rgba(15,23,42,0.08); }
+    input { width: 100%; padding: 10px; margin: 10px 0 16px; border: 2px solid #cbd5e1; border-radius: 8px; box-sizing: border-box; }
+    button { width: 100%; padding: 12px; background: #2563eb; color: #fff; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    .result { margin-top: 16px; font-weight: 700; color: #16a34a; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Find Largest Number</h1>
+    <label for="numbersInput">Enter numbers separated by commas:</label>
+    <input type="text" id="numbersInput" placeholder="e.g., 12, 45, 7, 89, 23" />
+    <button type="button" id="findBtn">Find Largest</button>
+    <p id="result" class="result"></p>
+  </div>
+
+  <script>
+    function findLargestNumber(arr) {
+      if (!Array.isArray(arr) || arr.length === 0) return null;
+      let largest = arr[0];
+      for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > largest) largest = arr[i];
+      }
+      return largest;
+    }
+
+    document.getElementById('findBtn').addEventListener('click', () => {
+      const raw = document.getElementById('numbersInput').value;
+      const numbers = raw
+        .split(',')
+        .map((n) => Number(n.trim()))
+        .filter((n) => !Number.isNaN(n));
+
+      const resultEl = document.getElementById('result');
+      if (numbers.length === 0) {
+        resultEl.style.color = '#dc2626';
+        resultEl.textContent = 'Please enter at least one valid number.';
+        return;
+      }
+      resultEl.style.color = '#16a34a';
+      resultEl.textContent = `Largest Number: ${findLargestNumber(numbers)}`;
+    });
+  </script>
+</body>
+</html>

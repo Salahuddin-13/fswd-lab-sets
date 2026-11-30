@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Set 7 - Q1: CSS-Only Dropdown Navigation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">EduPortal</div>
+    <ul class="menu">
+      <li><a href="#home">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#courses">Courses &#9662;</a>
+        <ul class="dropdown">
+          <li><a href="#html-css">HTML &amp; CSS</a></li>
+          <li><a href="#javascript">JavaScript</a></li>
+          <li><a href="#react">React.js</a></li>
+          <li><a href="#nodejs">Node.js</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#resources">Resources &#9662;</a>
+        <ul class="dropdown">
+          <li><a href="#docs">Documentation</a></li>
+          <li><a href="#labs">Lab Sets</a></li>
+          <li><a href="#cheatsheets">Cheat Sheets</a></li>
+        </ul>
+      </li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h1>Pure HTML &amp; CSS Dropdown Menu</h1>
+    <p>Hover over <strong>Courses</strong> or <strong>Resources</strong> to open the dropdown menus without JavaScript.</p>
+  </main>
+</body>
+</html>

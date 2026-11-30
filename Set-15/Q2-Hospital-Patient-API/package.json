@@ -1,0 +1,9 @@
+{
+  "name": "set15-q2-hospital-patient-api",
+  "version": "1.0.0",
+  "description": "Hospital Patient Record API with HTTP /health-check, URL filtering, callback admission, and EventEmitter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

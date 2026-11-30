@@ -1,0 +1,12 @@
+{
+  "name": "set13-q2-library-books-backend",
+  "version": "1.0.0",
+  "description": "Library Books Management Backend using FS, HTTP, URL, EventEmitter, Callbacks, and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

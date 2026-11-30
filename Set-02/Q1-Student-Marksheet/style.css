@@ -1,0 +1,73 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.sheet-wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+  margin: 0 0 6px;
+  text-align: center;
+  color: #0f172a;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.marksheet {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #1e40af;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.marksheet th,
+.marksheet td {
+  padding: 13px 16px;
+  text-align: center;
+  border-bottom: 1px solid #cbd5e1;
+  border-right: 1px dashed #e2e8f0;
+}
+
+.marksheet th:last-child,
+.marksheet td:last-child {
+  border-right: none;
+}
+
+.marksheet thead th {
+  background-color: #1e40af;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.marksheet tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.marksheet tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.marksheet tbody tr {
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.marksheet tbody tr:hover {
+  background-color: #dbeafe;
+  cursor: pointer;
+}

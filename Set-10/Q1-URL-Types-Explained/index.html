@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Set 10 - Q1: Absolute, Relative &amp; Root-Relative URLs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>URL Types in HTML Hyperlinks</h1>
+
+    <section class="card">
+      <h2>1. Absolute URL</h2>
+      <p>
+        Includes the full protocol (<code>https://</code>), domain name, and path. Used when linking to
+        external websites.
+      </p>
+      <p>Example: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">MDN HTML Docs</a></p>
+      <pre><code>&lt;a href="https://developer.mozilla.org/en-US/docs/Web/HTML"&gt;MDN HTML Docs&lt;/a&gt;</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>2. Relative URL</h2>
+      <p>
+        Points to a resource relative to the current file&apos;s directory (no leading slash or domain).
+      </p>
+      <p>Example: <a href="../Q2-Array-Min-Max/minMax.js">Open Q2 minMax.js (relative path)</a></p>
+      <pre><code>&lt;a href="../Q2-Array-Min-Max/minMax.js"&gt;Open Q2 minMax.js&lt;/a&gt;</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>3. Root-Relative URL</h2>
+      <p>
+        Starts with a single forward slash (<code>/</code>), resolving from the root of the current web
+        server domain regardless of the current page&apos;s folder depth.
+      </p>
+      <p>Example: <a href="/index.html">Home Page (/index.html)</a></p>
+      <pre><code>&lt;a href="/index.html"&gt;Home Page&lt;/a&gt;</code></pre>
+    </section>
+  </main>
+</body>
+</html>

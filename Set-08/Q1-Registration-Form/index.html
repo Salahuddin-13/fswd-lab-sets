@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Set 8 - Q1: Validated Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <form class="reg-form" action="#" method="post">
+    <h1>Student Registration</h1>
+
+    <label for="username">Username (4&ndash;15 alphanumeric chars)</label>
+    <input
+      type="text"
+      id="username"
+      name="username"
+      required
+      minlength="4"
+      maxlength="15"
+      pattern="[A-Za-z0-9_]+"
+      title="Only letters, numbers, and underscores (4-15 characters)"
+      placeholder="e.g., salahuddin_13"
+    />
+
+    <label for="email">Email Address</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      required
+      placeholder="student@university.edu"
+    />
+
+    <label for="age">Age (18&ndash;60)</label>
+    <input
+      type="number"
+      id="age"
+      name="age"
+      required
+      min="18"
+      max="60"
+      placeholder="21"
+    />
+
+    <label for="phone">Phone Number (10 digits)</label>
+    <input
+      type="tel"
+      id="phone"
+      name="phone"
+      required
+      pattern="[0-9]{10}"
+      maxlength="10"
+      title="Enter a valid 10-digit phone number"
+      placeholder="9876543210"
+    />
+
+    <label for="password">Password (min 8 characters)</label>
+    <input
+      type="password"
+      id="password"
+      name="password"
+      required
+      minlength="8"
+      maxlength="32"
+      placeholder="********"
+    />
+
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>

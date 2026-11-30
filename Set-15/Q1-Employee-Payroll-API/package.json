@@ -1,0 +1,12 @@
+{
+  "name": "set15-q1-employee-payroll-api",
+  "version": "1.0.0",
+  "description": "Employee Payroll REST API with HTTP health check, URL ID extraction, and callback payroll calculation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
